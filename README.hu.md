@@ -62,7 +62,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben. Internet n�
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt (a README korábban azt állította, hogy a licenc nincs megadva, noha a fájl létezik a tárolóban).
+Apache-2.0 — lásd a LICENSE fájlt (a README korábban azt állította, hogy a licenc nincs megadva, noha a fájl létezik a tárolóban).
 
 ## Szerző
 
@@ -70,7 +70,7 @@ Alexio — Alexandru-Ionuț Chiuță, kapcsolat: alexio@trom.tf
 
 ## Összefoglaló
 
-A Vitrina („kirakat”) egyetlen fájlból álló oldal, amely nyilvános Facebook-oldalakat, bejegyzéseket és videókat jelenít meg a Meta hivatalos Social Plugins iframe-jein keresztül, fiók nélkül, 8 nyelven. Az URL ellenőrzött (csak facebook.com / fb.watch / fb.com, hitelesítő adatok nélkül). Semmi nem tárolódik, nincs analitika, de a Meta közvetlenül tölti be a tartalmat, így látja az IP-címedet és a megtekintett URL-t: a fiók nélküli használat nem azonos a követés nélkülivel. Licenc: MIT, lásd LICENSE.
+A Vitrina („kirakat”) egyetlen fájlból álló oldal, amely nyilvános Facebook-oldalakat, bejegyzéseket és videókat jelenít meg a Meta hivatalos Social Plugins iframe-jein keresztül, fiók nélkül, 8 nyelven. Az URL ellenőrzött (csak facebook.com / fb.watch / fb.com, hitelesítő adatok nélkül). Semmi nem tárolódik, nincs analitika, de a Meta közvetlenül tölti be a tartalmat, így látja az IP-címedet és a megtekintett URL-t: a fiók nélküli használat nem azonos a követés nélkülivel. Licenc: Apache-2.0, lásd LICENSE.
 
 ## 2026.10.11-én ellenőrzött források
 

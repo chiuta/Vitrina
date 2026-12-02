@@ -62,7 +62,7 @@ Laden Sie `index.html` herunter und öffnen Sie sie in einem Browser. Ohne Inter
 
 ## Lizenz
 
-MIT — siehe die Datei LICENSE (die README besagte zuvor, die Lizenz sei nicht deklariert, obwohl die Datei im Repository existiert).
+Apache-2.0 — siehe die Datei LICENSE (die README besagte zuvor, die Lizenz sei nicht deklariert, obwohl die Datei im Repository existiert).
 
 ## Autor
 
@@ -70,7 +70,7 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
 
-Vitrina („Schaufenster“) ist eine Einzeldatei-Seite, die öffentliche Facebook-Seiten, -Beiträge und -Videos über die offiziellen Social-Plugins-iframes von Meta anzeigt, ohne Konto, in 8 Sprachen. Die URL wird validiert (nur facebook.com / fb.watch / fb.com, keine Zugangsdaten). Nichts wird gespeichert, keine Analysen, aber Meta lädt den Inhalt direkt und sieht daher Ihre IP und die angesehene URL: ohne Konto ist nicht dasselbe wie ohne Tracking. Lizenz: MIT, siehe LICENSE.
+Vitrina („Schaufenster“) ist eine Einzeldatei-Seite, die öffentliche Facebook-Seiten, -Beiträge und -Videos über die offiziellen Social-Plugins-iframes von Meta anzeigt, ohne Konto, in 8 Sprachen. Die URL wird validiert (nur facebook.com / fb.watch / fb.com, keine Zugangsdaten). Nichts wird gespeichert, keine Analysen, aber Meta lädt den Inhalt direkt und sieht daher Ihre IP und die angesehene URL: ohne Konto ist nicht dasselbe wie ohne Tracking. Lizenz: Apache-2.0, siehe LICENSE.
 
 ## Am 11.10.2026 geprüfte Quellen
 

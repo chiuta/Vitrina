@@ -62,7 +62,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur. Sans internet, l'int
 
 ## Licence
 
-MIT — voir le fichier LICENSE (le README indiquait auparavant que la licence n'était pas déclarée, alors que le fichier existe dans le dépôt).
+Apache-2.0 — voir le fichier LICENSE (le README indiquait auparavant que la licence n'était pas déclarée, alors que le fichier existe dans le dépôt).
 
 ## Auteur
 
@@ -70,7 +70,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 
 ## Résumé
 
-Vitrina (« vitrine ») est une page en un seul fichier qui affiche des pages, publications et vidéos Facebook publiques via les iframes officielles des Social Plugins de Meta, sans compte, en 8 langues. L'URL est validée (facebook.com / fb.watch / fb.com uniquement, sans identifiants). Rien n'est stocké, aucune analytique, mais Meta charge directement le contenu et voit donc votre IP et l'URL consultée : sans compte n'est pas synonyme de sans pistage. Licence : MIT, voir LICENSE.
+Vitrina (« vitrine ») est une page en un seul fichier qui affiche des pages, publications et vidéos Facebook publiques via les iframes officielles des Social Plugins de Meta, sans compte, en 8 langues. L'URL est validée (facebook.com / fb.watch / fb.com uniquement, sans identifiants). Rien n'est stocké, aucune analytique, mais Meta charge directement le contenu et voit donc votre IP et l'URL consultée : sans compte n'est pas synonyme de sans pistage. Licence : Apache-2.0, voir LICENSE.
 
 ## Sources vérifiées le 11.10.2026
 

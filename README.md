@@ -66,7 +66,7 @@ Download `index.html` and open it in a browser. Without internet the interface l
 
 ## License
 
-MIT — see the LICENSE file (the README previously said the license was not declared, although the file exists in the repository).
+Apache-2.0 — see the LICENSE file (the README previously said the license was not declared, although the file exists in the repository).
 
 ## Author
 
@@ -74,7 +74,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Summary
 
-Vitrina ("Display case") is a single-file page that shows public Facebook pages, posts and videos through Meta's official Social Plugins iframes, no account needed, in 8 languages. The URL is validated (facebook.com / fb.watch / fb.com only, no credentials). Nothing is stored, no analytics, but Meta loads the content directly, so it sees your IP and the URL you view: no account is not the same as no tracking. License: MIT, see LICENSE.
+Vitrina ("Display case") is a single-file page that shows public Facebook pages, posts and videos through Meta's official Social Plugins iframes, no account needed, in 8 languages. The URL is validated (facebook.com / fb.watch / fb.com only, no credentials). Nothing is stored, no analytics, but Meta loads the content directly, so it sees your IP and the URL you view: no account is not the same as no tracking. License: Apache-2.0, see LICENSE.
 
 ## Sources verified on 11.10.2026
 

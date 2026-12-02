@@ -62,7 +62,7 @@ Descarregue `index.html` e abra-o num navegador. Sem internet a interface carreg
 
 ## Licença
 
-MIT — ver o ficheiro LICENSE (o README dizia anteriormente que a licença não estava declarada, embora o ficheiro exista no repositório).
+Apache-2.0 — ver o ficheiro LICENSE (o README dizia anteriormente que a licença não estava declarada, embora o ficheiro exista no repositório).
 
 ## Autor
 
@@ -70,7 +70,7 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumo
 
-A Vitrina («montra») é uma página de um único ficheiro que apresenta páginas, publicações e vídeos públicos do Facebook através dos iframes oficiais dos Social Plugins da Meta, sem conta, em 8 idiomas. O URL é validado (apenas facebook.com / fb.watch / fb.com, sem credenciais). Nada é armazenado, sem análise de utilização, mas a Meta carrega diretamente o conteúdo, pelo que vê o seu IP e o URL que visualiza: sem conta não é o mesmo que sem rastreio. Licença: MIT, ver LICENSE.
+A Vitrina («montra») é uma página de um único ficheiro que apresenta páginas, publicações e vídeos públicos do Facebook através dos iframes oficiais dos Social Plugins da Meta, sem conta, em 8 idiomas. O URL é validado (apenas facebook.com / fb.watch / fb.com, sem credenciais). Nada é armazenado, sem análise de utilização, mas a Meta carrega diretamente o conteúdo, pelo que vê o seu IP e o URL que visualiza: sem conta não é o mesmo que sem rastreio. Licença: Apache-2.0, ver LICENSE.
 
 ## Fontes verificadas em 11.10.2026
 

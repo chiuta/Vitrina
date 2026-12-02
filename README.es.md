@@ -62,7 +62,7 @@ Descarga `index.html` y ábrelo en un navegador. Sin internet la interfaz se car
 
 ## Licencia
 
-MIT — véase el archivo LICENSE (el README decía antes que la licencia no estaba declarada, aunque el archivo existe en el repositorio).
+Apache-2.0 — véase el archivo LICENSE (el README decía antes que la licencia no estaba declarada, aunque el archivo existe en el repositorio).
 
 ## Autor
 
@@ -70,7 +70,7 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumen
 
-Vitrina («escaparate») es una página de un único archivo que muestra páginas, publicaciones y vídeos públicos de Facebook mediante los iframes oficiales de los Social Plugins de Meta, sin cuenta, en 8 idiomas. La URL se valida (solo facebook.com / fb.watch / fb.com, sin credenciales). No se almacena nada, no hay analítica, pero Meta carga directamente el contenido, por lo que ve tu IP y la URL que visualizas: sin cuenta no es lo mismo que sin rastreo. Licencia: MIT, véase LICENSE.
+Vitrina («escaparate») es una página de un único archivo que muestra páginas, publicaciones y vídeos públicos de Facebook mediante los iframes oficiales de los Social Plugins de Meta, sin cuenta, en 8 idiomas. La URL se valida (solo facebook.com / fb.watch / fb.com, sin credenciales). No se almacena nada, no hay analítica, pero Meta carga directamente el contenido, por lo que ve tu IP y la URL que visualizas: sin cuenta no es lo mismo que sin rastreo. Licencia: Apache-2.0, véase LICENSE.
 
 ## Fuentes verificadas el 11.10.2026
 
