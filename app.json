@@ -27,13 +27,13 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 668057,
-  "sha256": "a0d98288e5bdb9d4c1bc7540063a7f82ee50afa94d863c6354149c6d89583580",
+  "sizeBytes": 670495,
+  "sha256": "008a42733955e3c1e06c0ba10c8b56e73cd7be47ac0a4f9fb2c225f55d2b7751",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×6",
+      "script-src": "sha256×7",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "frame-src": "https://www.facebook.com https://*.facebook.com",
