@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "vitrina",
   "name": "Vitrina — conținut public Facebook, fără cont",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "updated": "2026-12-27",
   "description": "Vitrina afișează pagini, postări și video-uri publice Facebook prin modulele oficiale Meta, fără cont. Conținutul se încarcă de la Meta (IP și URL vizibile Meta). 8 limbi.",
   "egress": [
@@ -27,8 +27,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 678248,
-  "sha256": "1a57eb9c1941caf5c94efe1ec23194b7cda383c14dde650077acc307f5f63eb4",
+  "sizeBytes": 683411,
+  "sha256": "e3986cc08ead297a79c37630e0be16d0044c9c49a515782401204df1c8ec68e0",
   "csp": {
     "present": true,
     "directives": {
@@ -82,7 +82,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.4",
+    "version": "1.8.5",
     "modules": [
       "core",
       "store",
